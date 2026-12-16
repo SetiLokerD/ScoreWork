@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="ScoreLibrary.NUnitTests/ScoreLibrary.NUnitTests.csproj" />
+  <Project Path="ScoreLibrary.XUnitTests/ScoreLibrary.XUnitTests.csproj" />
+  <Project Path="ScoreLibrary/ScoreLibrary.csproj" />
+</Solution>
